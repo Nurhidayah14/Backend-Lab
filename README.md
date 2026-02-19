@@ -1,98 +1,183 @@
+# Laboratorium Informatika, Universitas Muhammadiyah Makassar
+
 <p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+  <a href="https://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
-
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
+<p align="center">
+  <a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
+  <a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
 </p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+---
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+# :books: Panduan Lengkap: Backend REST API dengan NestJS & Prisma
 
-## Project setup
+> Seri tutorial membangun backend REST API untuk aplikasi blog **"Median"** (klon sederhana Medium) menggunakan **NestJS**, **Prisma**, dan **PostgreSQL**.
 
-```bash
-$ npm install
+---
+
+## :clipboard: Daftar Chapter
+
+| # | Chapter | Topik Utama | Link |
+|---|---------|-------------|------|
+| 1 | **Membangun REST API** | Setup NestJS, PostgreSQL, Prisma, CRUD Articles, Swagger | [:book: Buka Chapter 1](./chapter-1/README.md) |
+| 2 | **Validasi Input & Error Handling** | ValidationPipe, class-validator, ParseIntPipe, Exception Filter | [:book: Buka Chapter 2](./chapter-2/README.md) |
+| 3 | **Data Relasional & User Management** | Model User, Relasi One-to-Many, CRUD Users, Sembunyikan Password | [:book: Buka Chapter 3](./chapter-3/README.md) |
+| 4 | **Authentication (JWT & Bcrypt)** | Passport, JWT Token, Auth Guard, Bcrypt Hashing, Swagger Auth | [:book: Buka Chapter 4](./chapter-4/README.md) |
+
+---
+
+## :dart: Apa yang Akan Kamu Bangun?
+
+```
++----------------------------------------------+
+|                MEDIAN API                     |
+|                                               |
+|   Articles   -> CRUD + Relasi ke Author       |
+|   Users      -> CRUD + Password Hashing       |
+|   Auth       -> Login + JWT Token             |
+|   Swagger    -> Dokumentasi API Otomatis       |
+|                                               |
+|   Tech Stack:                                 |
+|   - NestJS      (Framework)                   |
+|   - Prisma      (ORM)                         |
+|   - PostgreSQL  (Database)                    |
+|   - Swagger     (API Docs)                    |
+|   - Passport    (Authentication)              |
+|   - Docker      (PostgreSQL Container)        |
++----------------------------------------------+
 ```
 
-## Compile and run the project
+---
 
-```bash
-# development
-$ npm run start
+## :wrench: Teknologi yang Digunakan
 
-# watch mode
-$ npm run start:dev
+| Teknologi | Deskripsi |
+|-----------|-----------|
+| **NestJS** | Framework backend Node.js |
+| **Prisma** | ORM (Object-Relational Mapper) |
+| **PostgreSQL** | Database relasional |
+| **Swagger/OpenAPI** | Dokumentasi API otomatis |
+| **TypeScript** | Bahasa pemrograman |
+| **Docker** | Container untuk PostgreSQL |
+| **Passport** | Library authentication |
+| **JWT** | Token-based authentication |
+| **Bcrypt** | Password hashing |
+| **class-validator** | Validasi input |
 
-# production mode
-$ npm run start:prod
-```
+---
 
-## Run tests
+## :hammer_and_wrench: Prasyarat
 
-```bash
-# unit tests
-$ npm run test
+Sebelum memulai, pastikan kamu sudah menginstal:
 
-# e2e tests
-$ npm run test:e2e
+| Software | Versi Minimum | Cek Instalasi |
+|----------|---------------|---------------|
+| **Node.js** | v14+ | `node --version` |
+| **npm** | v6+ | `npm --version` |
+| **Docker** | v20+ | `docker --version` |
+| **VS Code** | Latest | - |
 
-# test coverage
-$ npm run test:cov
-```
+---
 
-## Deployment
+## :rocket: Cara Menggunakan Tutorial Ini
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+1. **Ikuti secara berurutan** - Setiap chapter membangun di atas chapter sebelumnya
+2. **Ketik kode sendiri** - Jangan copy-paste, ketik ulang agar lebih paham
+3. **Eksperimen** - Coba ubah kode dan lihat apa yang terjadi
+4. **Baca komentar** - Setiap kode dilengkapi penjelasan di komentar
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+---
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
+## :book: Ringkasan per Chapter
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+### Chapter 1: Membangun REST API
+> Setup proyek dari nol hingga REST API yang berfungsi penuh dengan dokumentasi Swagger.
 
-## Resources
+**Yang dipelajari:** NestJS CLI, Docker PostgreSQL, Prisma schema & migration, CRUD operations, Swagger/OpenAPI
 
-Check out a few resources that may come in handy when working with NestJS:
+### Chapter 2: Validasi Input & Error Handling
+> Membuat API lebih robust dengan validasi input dan penanganan error yang baik.
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+**Yang dipelajari:** ValidationPipe, class-validator decorators, ParseIntPipe, Exception Filters, PrismaClientExceptionFilter
 
-## Support
+### Chapter 3: Data Relasional & User Management
+> Menambahkan model User, relasi dengan Article, dan menyembunyikan data sensitif.
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+**Yang dipelajari:** Prisma relations, CRUD Users, ClassSerializerInterceptor, @Exclude decorator
 
-## Stay in touch
+### Chapter 4: Authentication (JWT & Bcrypt)
+> Mengamankan API dengan sistem login dan token-based authentication.
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+**Yang dipelajari:** Passport.js, JWT, Auth Guards, bcrypt password hashing, Swagger Bearer Auth
 
-## License
+---
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+## ✅ Progress Laporan Praktikum
+
+> **Instruksi:** Gunakan tabel ini sebagai overview progress keseluruhan.
+> Centang chapter yang sudah selesai dikerjakan. Detail checklist ada di masing-masing chapter.
+
+### Chapter 1 — Membangun REST API
+- [x] Persiapan lingkungan (Node.js, Docker, VS Code)
+- [x] Setup proyek NestJS
+- [x] Setup database PostgreSQL (Docker)
+- [x] Setup Prisma (install, init, schema)
+- [x] Model data & migrasi database
+- [x] Seed database dengan data awal
+- [x] Membuat Prisma Service & Module
+- [x] Setup Swagger
+- [x] Implementasi CRUD Articles (6 endpoint)
+- [x] Konfigurasi Swagger response types
+- [x] **📋 [Lihat detail checklist →](./chapter-1/README.md#-laporan-praktikum--chapter-1)**
+
+### Chapter 2 — Validasi Input & Error Handling
+- [x] Validasi input dengan `ValidationPipe` & `class-validator`
+- [x] Whitelist filtering (buang field yang tidak diinginkan)
+- [x] Transformasi parameter URL dengan `ParseIntPipe`
+- [x] Error handling dengan `NotFoundException`
+- [x] Membuat `PrismaClientExceptionFilter` (P2002, P2025)
+- [x] **📋 [Lihat detail checklist →](./chapter-2/README.md#-laporan-praktikum--chapter-2)**
+
+### Chapter 3 — Data Relasional & User Management
+- [x] Membuat model `User` dan relasi one-to-many dengan `Article`
+- [x] Migrasi dan seed data user
+- [x] Implementasi CRUD Users (5 endpoint)
+- [x] Menyembunyikan password dengan `@Exclude()` & `ClassSerializerInterceptor`
+- [x] Menampilkan relasi author di response Article
+- [x] **📋 [Lihat detail checklist →](./chapter-3/README.md#-laporan-praktikum--chapter-3)**
+
+### Chapter 4 — Authentication (JWT & Bcrypt)
+- [x] Setup Auth module dengan Passport & JWT
+- [x] Membuat endpoint `POST /auth/login`
+- [x] Membuat JWT Strategy & Auth Guard
+- [x] Melindungi endpoint Users dengan `@UseGuards`
+- [x] Integrasi Bearer Auth di Swagger
+- [x] Hashing password dengan bcrypt
+- [x] Update login untuk bcrypt
+- [x] **📋 [Lihat detail checklist →](./chapter-4/README.md#-laporan-praktikum--chapter-4)**
+
+### 🏁 Status Keseluruhan
+- [x] **Chapter 1 selesai**
+- [x] **Chapter 2 selesai**
+- [x] **Chapter 3 selesai**
+- [x] **Chapter 4 selesai**
+- [x] **🎓 SEMUA CHAPTER SELESAI — Praktikum telah diselesaikan seluruhnya**
+
+| Item | Keterangan |
+|------|------------|
+| Nama | Nurhidayah |
+| NIM | 105841115222 |
+| Tanggal Mulai | 17 Februari 2026 |
+| Tanggal Selesai | 19 Februari 2026 |
+| Tanda Tangan | Daya |
+
+---
+
+## :link: Referensi
+
+- [NestJS Documentation](https://docs.nestjs.com/)
+- [Prisma Documentation](https://www.prisma.io/docs/)
+- [Swagger/OpenAPI](https://swagger.io/)
+- [Passport.js](https://www.passportjs.org/)
